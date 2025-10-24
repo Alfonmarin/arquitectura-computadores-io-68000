@@ -46,30 +46,9 @@ El trabajo incluyó la implementación de las rutinas **INIT**, **RTI**, **SCAN*
 
 ---
 
-## 🧠 Descripción del funcionamiento
-El programa principal inicializa el sistema mediante `INIT`, configura el vector de interrupciones (`RTI`) y ejecuta un bucle continuo que:
-1. **Lee datos de la línea A** mediante `SCAN`.  
-2. **Almacena y procesa los caracteres en buffer**.  
-3. **Envía la información por la línea B** mediante `PRINT`.  
-
-Las interrupciones (`RTI`) controlan automáticamente la transmisión y recepción de caracteres, garantizando que los buffers no se desborden ni queden vacíos.
-
----
-
-## 🧪 Pruebas y resultados
-- Las pruebas se realizaron en el **simulador 68000**, usando **PuTTY** como terminal.  
-- Se verificó la **transmisión bidireccional entre líneas A y B**, observando correctamente los caracteres enviados y recibidos.  
-- Se depuraron los registros y la memoria paso a paso, confirmando el funcionamiento de los punteros circulares y la gestión correcta de interrupciones.
-
----
-
 ## 🕓 Dedicación y aprendizajes
 > Tiempo total invertido: **~40 horas**, incluyendo depuración y pruebas.  
 >  
 > El proyecto permitió afianzar los conocimientos sobre **arquitectura del procesador 68000**, **manejo de interrupciones** y **programación de bajo nivel**, mejorando la comprensión del funcionamiento real de los sistemas embebidos.
 
----
-
-## 🏁 Resultado final
-> Implementación completa y funcional de un sistema de **entrada/salida asíncrona** con gestión de interrupciones en **ensamblador 68000**, demostrando el flujo integral de lectura y transmisión mediante buffers y control de DUART.
 
